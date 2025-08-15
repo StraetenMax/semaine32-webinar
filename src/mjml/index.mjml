@@ -69,5 +69,18 @@
         <mj-spacer height="4px"> </mj-spacer>
       </mj-column>
     </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-text><img src="./images/position.png" alt=""/>NETGEAR - 2 rue de Marly le roi, 78150 LE CHESNAY</mj-text>
+      </mj-column>
+      <mj-column>
+        <mj-social>
+          <mj-social-element src="./images/facebookIcon.png" href="https://www.facebook.com/NETGEARFrance"/>
+          <mj-social-element src="./images/twitterIcon.png" href="https://twitter.com/NETGEARFrance"/>
+          <mj-social-element src="./images/linkedinIcon.png" href="https://www.linkedin.com/company/netgear-france/"/>
+          <mj-social-element src="./images/youtubeIcon.png" href="https://www.youtube.com/user/NETGEARFrance"/>
+        </mj-social>
+      </mj-column>
+    </mj-section>
   </mj-body>
 </mjml>
