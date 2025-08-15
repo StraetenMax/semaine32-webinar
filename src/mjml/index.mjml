@@ -17,7 +17,7 @@
       <mj-class name="T32-300" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="32px" line-height="50px" font-weight="300"/>
       <mj-class name="T25-300" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="25px" line-height="40px" font-weight="300"/>
       <mj-class name="T30-500" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="30px" line-height="40px" font-weight="500"/>
-      <mj-class name="T24-600" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-size="24px" line-height="28px" font-weight="600"/>
+      <mj-class name="T24-700" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-size="24px" line-height="28px" font-weight="700"/>
       <mj-class name="T14-400" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="14px" line-height="20px" font-weight="400"/>
       <mj-button padding="0" inner-padding="10px 10px" width="163px" border-radius="20px" font-family="&quot;Source Sans 3&quot;, Arial, Helvetica, sans-serif" font-style="normal" font-size="16px" line-height="20px" font-weight="700" text-transform="uppercase"></mj-button>
       <mj-class name="cT1" color="#2c262d"/>
@@ -44,23 +44,23 @@
         <mj-image padding="0" width="700px" src="./images/annonce.jpg" alt=""/>
       </mj-column>
     </mj-section>
-    <mj-section>
-      <mj-column>
-        <mj-image src="./images/illustration.jpg" alt=""/>
+    <mj-section padding="0">
+      <mj-column width="50%">
+        <mj-image padding="0" width="348px" src="./images/illustration.jpg" alt=""/>
       </mj-column>
-      <mj-column>
-        <mj-text>Webinar</mj-text>
-        <mj-text>Durant ce webinar, NETGEAR vous propose de découvrir :</mj-text>
-        <mj-text>&bull; Les principaux avantages technologiques du WiFi 6</mj-text>
-        <mj-text>&bull; Quelles sont les raisons de choisir les solutions WiFi 6 professionnelles NETGEAR</mj-text>
-        <mj-text>&bull; Bref aperçu de l'offre WiFi 6 de NETGEAR</mj-text>
-        <mj-text><img src="./images/cad.png" alt=""/>Jeudi 26 Août</mj-text>
-        <mj-divider></mj-divider>
-        <mj-text><img src="./images/temps.png" alt=""/>11h30</mj-text>
-        <mj-divider></mj-divider>
-        <mj-text><img src="./images/sablier.png" alt=""/>30 minutes </mj-text>
-        <mj-divider></mj-divider>
-        <mj-text><img src="./images/planning.png" alt=""/>Pour ceux qui souhaitent mieux comprendre la technologie WiFi 6 afin de mieux la présenter et savoir quelles solutions positionner pour quels besoins clients.</mj-text>
+      <mj-column width="50%">
+        <mj-text padding="0" mj-class="T24-700 cB">Webinar</mj-text>
+        <mj-text padding="0" mj-class="T14-400 cT0">Durant ce webinar, NETGEAR vous propose de découvrir :</mj-text>
+        <mj-text padding="0" mj-class="T14-400 cT0">&bull; Les principaux avantages technologiques du WiFi 6</mj-text>
+        <mj-text padding="0" mj-class="T14-400 cT0">&bull; Quelles sont les raisons de choisir les solutions WiFi 6 professionnelles NETGEAR</mj-text>
+        <mj-text padding="0" mj-class="T14-400 cT0">&bull; Bref aperçu de l'offre WiFi 6 de NETGEAR</mj-text>
+        <mj-text padding="0" mj-class="T14-400 cT0" vertical-align="middle"><img style="padding:0;vertical-align:middle;" width="40px" src="./images/cad.png" alt=""/>Jeudi 26 Août</mj-text>
+        <mj-divider padding="0" border-width="1px" border-style="solid" border-color="#CCCCCC"></mj-divider>
+        <mj-text padding="0" mj-class="T14-400 cT0" vertical-align="middle"><img style="padding:0;vertical-align:middle;" width="40px" src="./images/temps.png" alt=""/>11h30</mj-text>
+        <mj-divider padding="0" border-width="1px" border-style="solid" border-color="#CCCCCC"></mj-divider>
+        <mj-text padding="0" mj-class="T14-400 cT0" vertical-align="middle"><img style="padding:0;vertical-align:middle;" width="40px" src="./images/sablier.png" alt=""/>30 minutes</mj-text>
+        <mj-divider padding="0" border-width="1px" border-style="solid" border-color="#CCCCCC"></mj-divider>
+        <mj-text padding="0" mj-class="T14-400 cT0" vertical-align="middle"><img style="padding:0;vertical-align:middle;" width="40px" src="./images/planning.png" alt=""/>Pour ceux qui souhaitent mieux comprendre la technologie WiFi 6 afin de mieux la présenter et savoir quelles solutions positionner pour quels besoins clients.</mj-text>
         <mj-button>Je m'inscris</mj-button>
       </mj-column>
     </mj-section>
