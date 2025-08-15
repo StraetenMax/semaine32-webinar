@@ -39,6 +39,11 @@
         </mj-column>
       </mj-group>
     </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-image src="./images/annonce.jpg" alt=""/>
+      </mj-column>
+    </mj-section>
     <mj-section padding="0" background-color="#e7e9ec">
       <mj-column>
         <mj-spacer height="4px"> </mj-spacer>
