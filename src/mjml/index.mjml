@@ -50,10 +50,10 @@
       </mj-column>
       <mj-column width="50%" padding="20px 30px 10px 20px">
         <mj-text padding="0" padding-bottom="15px" mj-class="T24-700 cB">Webinar</mj-text>
-        <mj-text padding="0" padding-bottom="15px" mj-class="T14-400 cT0">Durant ce webinar, NETGEAR vous propose de découvrir :</mj-text>
-        <mj-text padding="0" padding-bottom="15px" mj-class="T14-400 cT0">&bull; Les principaux avantages technologiques du WiFi 6</mj-text>
-        <mj-text padding="0" padding-bottom="15px" mj-class="T14-400 cT0">&bull; Quelles sont les raisons de choisir les solutions WiFi 6 professionnelles NETGEAR</mj-text>
-        <mj-text padding="0" padding-bottom="15px" mj-class="T14-400 cT0">&bull; Bref aperçu de l'offre WiFi 6 de NETGEAR</mj-text>
+        <mj-text padding="0" padding-bottom="15px" mj-class="T14-400 cT0" letter-spacing="0.5px">Durant ce webinar, NETGEAR vous propose de découvrir :</mj-text>
+        <mj-text padding="0" padding-bottom="15px" mj-class="T14-400 cT0" letter-spacing="0.5px">&bull; Les <strong>principaux avantages</strong> technologiques du WiFi 6</mj-text>
+        <mj-text padding="0" padding-bottom="15px" mj-class="T14-400 cT0" letter-spacing="0.5px">&bull; Quelles sont les <strong>raisons de choisir</strong> les solutions WiFi 6 professionnelles NETGEAR</mj-text>
+        <mj-text padding="0" padding-bottom="15px" mj-class="T14-400 cT0" letter-spacing="0.5px">&bull; <strong>Bref aperçu de l'offre</strong> WiFi 6 de NETGEAR</mj-text>
         <mj-text padding="0" mj-class="T14-400 cT0" vertical-align="middle"><img style="padding:10px;padding-left:0;vertical-align:middle;" width="40px" src="./images/cad.png" alt=""/><span style="padding:10px 0px;">Jeudi 26 Août</span></mj-text>
         <mj-divider padding="0" border-width="1px" border-style="solid" border-color="#CCCCCC"></mj-divider>
         <mj-text padding="0" mj-class="T14-400 cT0" vertical-align="middle"><img style="padding:10px;padding-left:0;vertical-align:middle;" width="40px" src="./images/temps.png" alt=""/><span style="padding:10px 0px;">11h30</span></mj-text>
